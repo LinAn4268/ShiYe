@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T03:55:50.048Z",
+  "updated_at": "2026-12-07T03:58:44.511Z",
   "items": {
     "c_35d8ea8da36e3557dc198d03": {
       "status": "retry",
@@ -73,94 +73,94 @@
       "updated_at": "2026-11-23T03:29:26.874Z"
     },
     "c_d17ceb0bb96df73731774cce": {
-      "status": "retry",
-      "attempts": 2,
+      "status": "failed",
+      "attempts": 3,
       "source_id": "who",
       "url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response",
       "title_original": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
       "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
       "code": "llm_http",
-      "updated_at": "2026-11-30T03:55:44.388Z"
+      "updated_at": "2026-12-07T03:58:38.973Z"
     },
     "c_356839c316e21567285ddd85": {
-      "status": "retry",
-      "attempts": 2,
+      "status": "failed",
+      "attempts": 3,
       "source_id": "loc",
       "url": "https://blogs.loc.gov/picturethis/2026/11/the-drama-of-the-heavens-at-adler-planetarium/",
       "title_original": "The Drama of the Heavens at Adler Planetarium",
       "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
       "code": "llm_http",
-      "updated_at": "2026-11-30T03:55:44.388Z"
+      "updated_at": "2026-12-07T03:58:38.973Z"
     },
     "c_93e808deaa0d9033750ecef8": {
-      "status": "retry",
-      "attempts": 2,
+      "status": "failed",
+      "attempts": 3,
       "source_id": "loc",
       "url": "https://blogs.loc.gov/picturethis/2026/11/finding-pictures-toni-frissell-fashion-in-color/",
       "title_original": "Finding Pictures: Toni Frissell—Fashion in Color",
       "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
       "code": "llm_http",
-      "updated_at": "2026-11-30T03:55:44.388Z"
+      "updated_at": "2026-12-07T03:58:38.973Z"
     },
     "c_a9ae88aad1742934e85782d9": {
-      "status": "retry",
-      "attempts": 2,
+      "status": "failed",
+      "attempts": 3,
       "source_id": "loc",
       "url": "https://blogs.loc.gov/picturethis/2026/11/balthazar-korab-and-the-florence-flood-of-1966/",
       "title_original": "Balthazar Korab and the Florence Flood of 1966",
       "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
       "code": "llm_http",
-      "updated_at": "2026-11-30T03:55:44.388Z"
+      "updated_at": "2026-12-07T03:58:38.973Z"
     },
     "c_a50690b2d17f7fc39440d23e": {
-      "status": "retry",
-      "attempts": 2,
+      "status": "failed",
+      "attempts": 3,
       "source_id": "loc",
       "url": "https://blogs.loc.gov/picturethis/2026/10/bridges-through-the-lens-of-a-historic-american-engineering-record-photographer/",
       "title_original": "Bridges through the Lens of a Historic American Engineering Record Photographer",
       "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
       "code": "llm_http",
-      "updated_at": "2026-11-30T03:55:44.388Z"
+      "updated_at": "2026-12-07T03:58:38.973Z"
     },
     "c_c0584d18c755bee6a869ee78": {
-      "status": "retry",
-      "attempts": 2,
+      "status": "failed",
+      "attempts": 3,
       "source_id": "loc",
       "url": "https://blogs.loc.gov/picturethis/2026/10/from-left-to-right-field-baseball-in-panorama/",
       "title_original": "From Left to Right Field: Baseball in Panorama",
       "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
       "code": "llm_http",
-      "updated_at": "2026-11-30T03:55:44.388Z"
+      "updated_at": "2026-12-07T03:58:38.973Z"
     },
     "c_dc36a4e2b6ffc32e0af45122": {
-      "status": "retry",
-      "attempts": 2,
+      "status": "failed",
+      "attempts": 3,
       "source_id": "loc",
       "url": "https://blogs.loc.gov/picturethis/2026/10/paddle-up-ping-pong-in-pictures/",
       "title_original": "Paddle Up! Ping-Pong in Pictures",
       "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
       "code": "llm_http",
-      "updated_at": "2026-11-30T03:55:44.388Z"
+      "updated_at": "2026-12-07T03:58:38.973Z"
     },
     "c_72ac6e85da1f66c1c801bc65": {
-      "status": "retry",
-      "attempts": 2,
+      "status": "failed",
+      "attempts": 3,
       "source_id": "loc",
       "url": "https://blogs.loc.gov/picturethis/2026/10/a-fire-lookout-in-the-white-mountains/",
       "title_original": "A Fire Lookout in the White Mountains",
       "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
       "code": "llm_http",
-      "updated_at": "2026-11-30T03:55:44.388Z"
+      "updated_at": "2026-12-07T03:58:38.973Z"
     },
     "c_d618813b55b6b4988072d58d": {
-      "status": "retry",
-      "attempts": 2,
+      "status": "failed",
+      "attempts": 3,
       "source_id": "loc",
       "url": "https://blogs.loc.gov/picturethis/2026/10/navigating-the-grid/",
       "title_original": "Navigating the Grid",
       "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
       "code": "llm_http",
-      "updated_at": "2026-11-30T03:55:44.388Z"
+      "updated_at": "2026-12-07T03:58:38.973Z"
     },
     "c_fd656e914b5d9f397cc33106": {
       "status": "retry",
@@ -183,64 +183,64 @@
       "updated_at": "2026-11-23T03:29:26.874Z"
     },
     "c_660513e8002263f00fbbd0c8": {
-      "status": "retry",
-      "attempts": 2,
+      "status": "failed",
+      "attempts": 3,
       "source_id": "wikimedia",
       "url": "https://wikimediafoundation.org/news/2026/11/19/wikipedia-recognized-as-a-digital-public-good/",
       "title_original": "Wikipedia Recognized as a Digital Public Good",
       "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
       "code": "llm_http",
-      "updated_at": "2026-11-30T03:55:44.388Z"
+      "updated_at": "2026-12-07T03:58:38.973Z"
     },
     "c_d72c5f7a226dd4cfdca68cb5": {
-      "status": "retry",
-      "attempts": 2,
+      "status": "failed",
+      "attempts": 3,
       "source_id": "wikimedia",
       "url": "https://wikimediafoundation.org/news/2026/10/30/wikimedia-foundation-amicus-brief-new-york-times-v-open-ai-case/",
       "title_original": "The Wikimedia Foundation files to protect open knowledge in New York Times v OpenAI case",
       "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
       "code": "llm_http",
-      "updated_at": "2026-11-30T03:55:44.388Z"
+      "updated_at": "2026-12-07T03:58:38.973Z"
     },
     "c_b52b74e4391ffab1f7c396ea": {
-      "status": "retry",
-      "attempts": 2,
+      "status": "failed",
+      "attempts": 3,
       "source_id": "wikimedia",
       "url": "https://wikimediafoundation.org/news/2026/09/30/un-general-assembly-wikipedia-human-knowledge/",
       "title_original": "Human knowledge at stake: Wikimedia Foundation makes its case at the United Nations General Assembly",
       "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
       "code": "llm_http",
-      "updated_at": "2026-11-30T03:55:44.388Z"
+      "updated_at": "2026-12-07T03:58:38.973Z"
     },
     "c_b29ac3e286335cb880334e41": {
-      "status": "retry",
-      "attempts": 2,
+      "status": "failed",
+      "attempts": 3,
       "source_id": "wikimedia",
       "url": "https://wikimediafoundation.org/news/2026/09/03/us-staff-unionization-vote/",
       "title_original": "Wikimedia Foundation Statement on US staff unionization",
       "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
       "code": "llm_http",
-      "updated_at": "2026-11-30T03:55:44.388Z"
+      "updated_at": "2026-12-07T03:58:38.973Z"
     },
     "c_622d0feccc81f0a0116888f9": {
-      "status": "retry",
-      "attempts": 2,
+      "status": "failed",
+      "attempts": 3,
       "source_id": "wikimedia",
       "url": "https://wikimediafoundation.org/news/2026/08/04/wikimedia-foundation-welcomes-rena-kokalari-as-new-chief-people-officer/",
       "title_original": "Wikimedia Foundation welcomes Rena Kokalari as new Chief People Officer",
       "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
       "code": "llm_http",
-      "updated_at": "2026-11-30T03:55:44.388Z"
+      "updated_at": "2026-12-07T03:58:38.973Z"
     },
     "c_10758b9d517bc249e62e9c0e": {
-      "status": "retry",
-      "attempts": 2,
+      "status": "failed",
+      "attempts": 3,
       "source_id": "wikimedia",
       "url": "https://wikimediafoundation.org/news/2026/07/27/statement-cwa-recognition-request/",
       "title_original": "Wikimedia Foundation Statement on US unionization request",
       "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
       "code": "llm_http",
-      "updated_at": "2026-11-30T03:55:44.388Z"
+      "updated_at": "2026-12-07T03:58:38.973Z"
     },
     "c_86b03e06cd0e3c80abbf345a": {
       "status": "retry",
@@ -364,13 +364,143 @@
     },
     "c_7bee4643fe1a951e4a4af7e9": {
       "status": "retry",
-      "attempts": 1,
+      "attempts": 2,
       "source_id": "loc",
       "url": "https://blogs.loc.gov/picturethis/2026/11/come-and-get-it/",
       "title_original": "Come and Get It!",
       "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
       "code": "llm_http",
-      "updated_at": "2026-11-30T03:55:44.388Z"
+      "updated_at": "2026-12-07T03:58:38.973Z"
+    },
+    "c_5f8dbf4080f2301679d2a606": {
+      "status": "retry",
+      "attempts": 1,
+      "source_id": "nasa",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+      "title_original": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
+      "code": "llm_http",
+      "updated_at": "2026-12-07T03:58:38.973Z"
+    },
+    "c_7525d585fd47ba909c15bbc2": {
+      "status": "retry",
+      "attempts": 1,
+      "source_id": "nasa",
+      "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+      "title_original": "APOD: 2026 December 5 – MESSENGER’s First Day",
+      "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
+      "code": "llm_http",
+      "updated_at": "2026-12-07T03:58:38.973Z"
+    },
+    "c_4d4bc0fa74f229cefd1eb621": {
+      "status": "retry",
+      "attempts": 1,
+      "source_id": "nasa",
+      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+      "title_original": "Sols 5091-5096: The Little Camera That Could",
+      "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
+      "code": "llm_http",
+      "updated_at": "2026-12-07T03:58:38.973Z"
+    },
+    "c_7c6204e3d14068044fccc5e1": {
+      "status": "retry",
+      "attempts": 1,
+      "source_id": "nasa",
+      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "title_original": "NASA, Italy to Provide Update on Moon Base Plans",
+      "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
+      "code": "llm_http",
+      "updated_at": "2026-12-07T03:58:38.973Z"
+    },
+    "c_375d6aff5d6a45b1b659fb45": {
+      "status": "retry",
+      "attempts": 1,
+      "source_id": "nasa",
+      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "title_original": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
+      "code": "llm_http",
+      "updated_at": "2026-12-07T03:58:38.973Z"
+    },
+    "c_5893464f9dbb2b12791f5795": {
+      "status": "retry",
+      "attempts": 1,
+      "source_id": "nasa",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+      "title_original": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+      "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
+      "code": "llm_http",
+      "updated_at": "2026-12-07T03:58:38.973Z"
+    },
+    "c_e187ae8f054ed9d958c80655": {
+      "status": "retry",
+      "attempts": 1,
+      "source_id": "nasa",
+      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+      "title_original": "Major Storm Soaks Southern California",
+      "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
+      "code": "llm_http",
+      "updated_at": "2026-12-07T03:58:38.973Z"
+    },
+    "c_a4dc56f84572cc06bd33799d": {
+      "status": "retry",
+      "attempts": 1,
+      "source_id": "nasa",
+      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+      "title_original": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+      "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
+      "code": "llm_http",
+      "updated_at": "2026-12-07T03:58:38.973Z"
+    },
+    "c_302721d0b0614541a374dac1": {
+      "status": "retry",
+      "attempts": 1,
+      "source_id": "nasa",
+      "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
+      "title_original": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+      "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
+      "code": "llm_http",
+      "updated_at": "2026-12-07T03:58:38.973Z"
+    },
+    "c_1c99140ca6b3e43145c530e0": {
+      "status": "retry",
+      "attempts": 1,
+      "source_id": "loc",
+      "url": "https://blogs.loc.gov/picturethis/2026/12/winters-glow-artificial-light-in-the-u-s-patent-office-trademark-collection/",
+      "title_original": "Winter’s Glow: Artificial Light in the U.S. Patent Office Trademark Collection",
+      "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
+      "code": "llm_http",
+      "updated_at": "2026-12-07T03:58:38.973Z"
+    },
+    "c_607f809370f344d62b144f28": {
+      "status": "retry",
+      "attempts": 1,
+      "source_id": "wikimedia",
+      "url": "https://wikimediafoundation.org/news/2026/12/02/7-reasons-you-should-donate-to-wikipedia/",
+      "title_original": "7 reasons you should donate to Wikipedia",
+      "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
+      "code": "llm_http",
+      "updated_at": "2026-12-07T03:58:38.973Z"
+    },
+    "c_0d69e5fb36927ceb43cbe27e": {
+      "status": "retry",
+      "attempts": 1,
+      "source_id": "wikimedia",
+      "url": "https://wikimediafoundation.org/news/2026/12/01/wikipedia-most-read-articles-2026/",
+      "title_original": "Wikipedia’s most-read articles of 2026",
+      "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
+      "code": "llm_http",
+      "updated_at": "2026-12-07T03:58:38.973Z"
+    },
+    "c_3b1d2c5d0cd927632c98b236": {
+      "status": "retry",
+      "attempts": 1,
+      "source_id": "wikimedia",
+      "url": "https://wikimediafoundation.org/news/2026/11/30/in-the-ai-era-wikipedia-has-never-been-more-valuable/",
+      "title_original": "In the AI era, Wikipedia has never been more valuable",
+      "last_error": "模型接口 HTTP 401：{\n  \"error\": {\n    \"message\": \"Incorrect API key provided: sk-5302a***********************e0a1. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_reques",
+      "code": "llm_http",
+      "updated_at": "2026-12-07T03:58:38.973Z"
     }
   }
 }
